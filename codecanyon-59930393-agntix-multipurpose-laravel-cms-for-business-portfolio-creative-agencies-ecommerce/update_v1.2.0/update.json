@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "release_date": "2025-09-26",
+  "migrations": false,
+  "seeders": [
+    "Version1_2Seeder"
+  ]
+}
